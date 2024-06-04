@@ -1,4 +1,4 @@
-Can I link to [home](https://github.com/christineyost/PersonalWebsite/wiki) from this page?
+Can I link to [[the home page|Home]] from this page?
 
 # Header
 ## Header 2
