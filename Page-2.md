@@ -1,4 +1,4 @@
-Can I link to [the home page](./Home) from this page?
+Can I link to [the home page](./Home.md) from this page?
 
 # Header
 ## Header 2
